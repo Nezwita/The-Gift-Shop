@@ -25,3 +25,94 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-playfair), serif;
 }
+
+/* Journal article body — readable measure, brand palette */
+.journal-prose {
+  font-size: 1.0625rem;
+  line-height: 1.85;
+  color: #2a2a2a;
+}
+
+.journal-prose p {
+  margin: 0 0 1.5rem;
+}
+
+.journal-prose > p:first-child {
+  font-size: 1.1875rem;
+  color: var(--color-midnight-blue);
+}
+
+.journal-prose h2 {
+  font-family: var(--font-playfair), serif;
+  font-size: 1.875rem;
+  line-height: 1.3;
+  color: var(--color-midnight-blue);
+  margin: 3rem 0 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(197, 179, 88, 0.5);
+}
+
+.journal-prose h3 {
+  font-family: var(--font-playfair), serif;
+  font-size: 1.375rem;
+  line-height: 1.4;
+  color: var(--color-midnight-blue);
+  margin: 2.25rem 0 0.85rem;
+}
+
+.journal-prose h4 {
+  font-family: var(--font-playfair), serif;
+  font-size: 1.125rem;
+  color: var(--color-midnight-blue);
+  margin: 2rem 0 0.75rem;
+}
+
+.journal-prose strong {
+  color: var(--color-midnight-blue);
+  font-weight: 600;
+}
+
+.journal-prose em {
+  color: #3d3d3d;
+}
+
+.journal-prose a {
+  color: var(--color-midnight-blue);
+  text-decoration: underline;
+  text-decoration-color: var(--color-champagne-gold);
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.journal-prose a:hover {
+  color: #9a8a3c;
+}
+
+.journal-prose ul,
+.journal-prose ol {
+  margin: 0 0 1.75rem;
+  padding-left: 1.25rem;
+}
+
+.journal-prose ul {
+  list-style: disc;
+}
+
+.journal-prose ol {
+  list-style: decimal;
+}
+
+.journal-prose li {
+  margin-bottom: 0.6rem;
+  padding-left: 0.35rem;
+}
+
+.journal-prose li::marker {
+  color: var(--color-champagne-gold);
+}
+
+.journal-prose hr {
+  border: 0;
+  border-top: 1px solid rgba(16, 24, 32, 0.12);
+  margin: 3rem 0;
+}

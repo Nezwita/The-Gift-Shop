@@ -28,11 +28,17 @@ const Header = () => {
         >
           Gifts
         </Link>
-        <Link 
+        <Link
           href="/our-story"
           className="text-sm font-medium uppercase tracking-widest text-slate-black hover:text-champagne-gold transition-colors"
         >
           Our Story
+        </Link>
+        <Link
+          href="/journal"
+          className="text-sm font-medium uppercase tracking-widest text-slate-black hover:text-champagne-gold transition-colors"
+        >
+          Journal
         </Link>
         <Link href="/cart" className="relative text-sm font-medium uppercase tracking-widest text-slate-black hover:text-champagne-gold transition-colors flex items-center gap-2">
           <span>Cart</span>

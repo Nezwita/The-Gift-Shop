@@ -24,6 +24,7 @@ const Footer = () => {
               <li><Link href="/gifts" className="hover:text-white transition-colors">Full Catalog</Link></li>
               <li><Link href="/cities" className="hover:text-white transition-colors">Explore Cities</Link></li>
               <li><Link href="/our-story" className="hover:text-white transition-colors">Our Story</Link></li>
+              <li><Link href="/journal" className="hover:text-white transition-colors">Journal</Link></li>
               <li><Link href="/cart" className="hover:text-white transition-colors">Your Cart</Link></li>
             </ul>
           </div>
