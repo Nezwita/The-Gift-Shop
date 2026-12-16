@@ -14,6 +14,7 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://curatedcities.com'),
   title: "CuratedCities - Luxury Global Gifts & Iconic Local Treasures",
   description: "Experience the world's finest luxury gifts. Hand-curated, iconic treasures from vibrant metropolises like NYC, Paris, and Tokyo. Premium quality, global delivery.",
   keywords: ["luxury gifts", "curated gifts", "authentic local treasures", "premium global shopping", "NYC luxury gifts", "Paris designer gifts", "gifts with stories", "artisanal global treasures"],
